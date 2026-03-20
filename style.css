@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --beige: #f5e6d3;
+    --arena: #e8c9a0;
+    --terracota: #c96f4a;
+    --arcilla: #a6533c;
+    --marron: #5c3a2e;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.seccion {
+    width: 100%;
+    height: 100vh;
+    padding: 60px;
+    color: white;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+p {
+    width: 60%;
+    margin-bottom: 20px;
+}
+
+/*botones*/
+.boton {
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    color: white;
+}
+
+/* SECCIÓNES*/
+/*imagen corriente y moliente*/
+.sec1 {
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),
+        url('https://picsum.photos/id/1025/1200/800');
+    background-size: cover;
+    background-position: center;
+}
+
+/*imagen con overlay más oscuro*/
+.sec2 {
+    background-image: 
+        linear-gradient(rgba(92,58,46,0.7), rgba(92,58,46,0.7)),
+        url('https://picsum.photos/id/1035/1200/800');
+    background-size: cover;
+    background-position: center;
+}
+
+/*imagen fija*/
+.sec3 {
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url('https://picsum.photos/id/1043/1200/800');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* esto hace el efecto guapo */
+}
+
+/*botones con degradado*/
+.btn1 {
+    background: linear-gradient(to right, var(--terracota), var(--arcilla));
+}
+
+.btn2 {
+    background: linear-gradient(to right, var(--arena), var(--marron));
+}
+
+.btn3 {
+    background: linear-gradient(to right, var(--beige), var(--terracota));
+}
